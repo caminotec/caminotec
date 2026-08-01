@@ -1,19 +1,20 @@
 # Camino
 
-**Camino** é uma holding que reúne soluções tecnológicas voltadas para gestão empresarial e análise de mercado. Nosso foco é oferecer sistemas integrados e inovadores para potencializar a eficiência e a tomada de decisões das empresas.
+**Camino** é uma holding de tecnologia focada em desenvolver soluções para sellers e empresas que atuam em marketplaces.
 
-## Empresas do Grupo
+## Produtos
 
 ### Avantpro
-Sistema de análise de mercado que oferece insights estratégicos por meio de dados avançados, ajudando empresas a entender melhor seu setor e seus concorrentes.
 
-### BonoERP
-ERP focado em marketplace, ideal para negócios que operam em múltiplos canais e plataformas digitais.
+O **Avantpro** é uma plataforma que ajuda sellers a vender mais no **Mercado Livre, Shopee, Amazon** e outros marketplaces.
+
+A solução é composta por:
+
+- **Avantpro Extensão:** extensão para navegador com ferramentas de análise de mercado, concorrentes, produtos e oportunidades.
+- **Avantpro Control:** plataforma de gestão financeira que permite acompanhar o lucro em tempo real das vendas no Mercado Livre e Shopee.
+
+Para mais informações, acesse: https://avantpro.com.br
 
 ---
 
-Para mais informações sobre cada sistema, acesse os repositórios ou sites dedicados a cada produto.
-
----
-
-Camino © 2025
+Camino © 2026
