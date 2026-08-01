@@ -1,4 +1,4 @@
-# Camino
+# Camino Tec
 
 **Camino** é uma holding de tecnologia focada em desenvolver soluções para sellers e empresas que atuam em marketplaces.
 
@@ -17,4 +17,4 @@ Para mais informações, acesse: https://avantpro.com.br
 
 ---
 
-Camino © 2026
+Camino Tec © 2026
